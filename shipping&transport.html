@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/996973c893.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Roboto+Slab:wght@200;400;600;900&display=swap"
+        rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color:midnightblue;
+        }
+
+        .navagation {
+            background-color:midnightblue;
+            border-top: 2px solid coral;
+            padding: 12px 40px;
+        }
+
+        .brand-logo {
+            height: 26px;
+            width: auto;
+        }
+
+        .navagation-link {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+        body {
+
+            background: #252525;
+
+            font-family: "Baloo Tamma 2", cursive;
+
+        }
+
+        /* Main Heading Font */
+
+        .m-heading {
+
+            font-family: "Roboto Slab", serif;
+
+        }
+
+        .text-white {
+
+            color: white;
+
+        }
+
+        /* Main Container height*/
+
+        .main-container {
+
+            height: 100vh;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+            background-image: url('cargo-ship-icon-simple-illustration-vector-icon-web_63368098');
+
+            background-attachment: fixed;
+
+            background-size: cover;
+
+        }
+
+        /* Aligning items in main row */
+
+        .main_row {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+
+        }
+
+        /* Changing Name Font sixe */
+
+        .main_row h1 {
+
+            font-size: 5rem;
+
+
+        }
+
+        /* Making the main image the size of the screen */
+
+        .main_row img {
+
+            width: auto;
+
+            height: 100vh;
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid navagation p-3 ">
+        <div class="row">
+            <div class="col-6 d-flex justify-content-start align-items-center"></div>
+            <i class="fas fa-code fa-2x text-warning pb-3"></i>
+            <h5 class="d-inline pl-2 text-white">CODINGAL</h5>
+            <div class="col-6 pt-2">
+                <div class="row p-0 align-items-center justify-content-end d-flex text-center">
+                    <div class="col-3">
+                        <a herf="#about" class="text-white navagation-link">about</a>
+                    </div>
+                    <div class="col-3">
+                        <a herf="#projets" class="text-white navagation-link">projets</a>
+                    </div>
+                    <div class="col-3">
+                        <a herf="#soial-media" class="text-white navagation-link">socail-media</a>
+                    </div>
+                    <div class="col-3">
+                        <a herf="#resume" class="text-white navagation-link">resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="main-container container">
+        <h2 class=" text-white">Welcome </h2>
+        <h1 class="text-danger m-heading">Shiping & transport </h1>
+        <h2 class=" text-white">scroll down for more info</h2>
+    </div>
+    <div class="about " id="container  about p-5">
+    </div class="row">
+    <div class="col-6 pt-5 pl-5 pb-5  text-white">
+        <h3>Ship captins</h3>
+        <p>at frankfurt port 9-0  expeting departure time 12:28</p>
+        <button class="btn btn-warning text-white">Learn More</button>
+    </div>
+    <div id="projects" class="container mt-5 pt-5">
+        <h1 class="text-warning mb-5 pb-5">My projects</h1>
+        <div class="row">
+            <div class="col-4 mb-5">
+                <div class="card" style="width: 18rem">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Time Table
+                        </h5>
+                        <p class="card-text"> mcv cargo departure 12:15 <br>
+                            Car and cargo ship CCS departure 13:05<br> cargo logstics CLT departure 13:39
+                            card content</p>
+                        <a href="#" class="btn btn-primary">See Timetable</a>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="col-4 mb-5">
+                <div class="card" style="width: 18rem">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Captins mesage
+                        </h5>
+                        <p>we have been trying our best at sea...</p> class="card-text">
+                            card content
+                    
+                        <a href="#" class="btn btn-primary"> Ships Captins full meseage</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="socail-media" class="container-fluid">
+        <div class="container py-5 text-white">
+            <h4 class="text-warning">socail-media</h4>
+            <h1 class="m-heading">Tell Us your expierince</h1>
+            <div class="row pt-5">
+                <div class="col-6 media-link btn" herf="#">
+                    <div class="row">
+                        <div class="col-6 d-flex justify-content-start">
+                            <h3 class="m-0 pt-2 text-white"> linkedin</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 media-link btn" herf="#">
+                    <div class="row">
+                        <div class="col-6 d-flex justify-content-start">
+                            <h3 class="m-0 pt-2 text-white"> Instagram</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 media-link btn" herf="#">
+                    <div class="row">
+                        <div class="col-6 d-flex justify-content-start">
+                            <h3 class="m-0 pt-2 text-white"> E-mail</h3>
+                        </div>
+                    </div>
+                </div>
+                <h1>(:</h1>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container text-center text-warning py-3 mt-5">
+            <h5>Copyright &copy; year 2027</h5>
+        </div>
+    </footer>
+</body>
+
+</html>
